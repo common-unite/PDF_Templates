@@ -21,10 +21,13 @@
       "enableTranslationWorkbench": true
     },
     "CampaignSettings": {
-      "enableAccountsAsCM" : true
+      "enableAccountsAsCM": true
     },
     "EmailTemplateSettings": {
       "enableTemplateEnhancedFolderPref": true
+    },
+    "experienceBundleSettings": {
+      "enableExperienceBundleMetadata": true
     }
   },
   "objectSettings": {
